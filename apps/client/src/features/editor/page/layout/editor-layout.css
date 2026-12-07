@@ -1,0 +1,32 @@
+/* Page editor layout: the splitter's hover and focus states (inline styles cannot express them). */
+
+.editor-splitter::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  transform: translateX(-50%);
+  background-color: transparent;
+  transition:
+    background-color 150ms ease,
+    width 150ms ease;
+}
+
+.editor-splitter:hover::after,
+.editor-splitter:focus-visible::after {
+  background-color: var(--mantine-primary-color-filled);
+  width: 2px;
+}
+
+.editor-splitter:focus-visible {
+  outline: 2px solid var(--mantine-primary-color-filled);
+  outline-offset: -2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .editor-splitter::after {
+    transition: none;
+  }
+}

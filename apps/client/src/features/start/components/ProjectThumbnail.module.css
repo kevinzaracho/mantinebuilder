@@ -1,0 +1,25 @@
+.frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: light-dark(var(--mantine-color-gray-1), var(--mantine-color-dark-6));
+}
+
+/* The canvas is laid out at 1280 px and scaled from the top-left corner (see the inline style). */
+.canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border: 0;
+  background-color: var(--mantine-color-body);
+  transform-origin: 0 0;
+  pointer-events: none;
+  transition: opacity 200ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .canvas {
+    transition: none;
+  }
+}

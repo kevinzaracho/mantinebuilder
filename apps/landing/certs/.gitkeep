@@ -1,0 +1,15 @@
+# Development Certificates
+
+Place your development certificates here:
+
+- `_wildcard.mantinebuilder.test.pem` - Certificate file
+- `_wildcard.mantinebuilder.test-key.pem` - Key file
+
+You can generate these using [mkcert](https://github.com/FiloSottile/mkcert):
+
+```bash
+mkcert -install
+mkcert "*.mantinebuilder.test"
+```
+
+These files are gitignored.

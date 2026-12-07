@@ -1,0 +1,52 @@
+{
+  "name": "@mantinebuilder/docs",
+  "version": "5.0.0",
+  "private": true,
+  "scripts": {
+    "patch": "node scripts/patch-docusaurus.mjs",
+    "generate-favicon": "vpx scripts/generate-favicon.ts",
+    "dev": "pnpm run patch && pnpm run generate-favicon && docusaurus start --port 5700 --no-open",
+    "build": "pnpm run patch && pnpm run generate-favicon && docusaurus build",
+    "swizzle": "docusaurus swizzle",
+    "deploy": "wrangler deploy",
+    "clear": "docusaurus clear",
+    "serve": "docusaurus serve",
+    "write-translations": "docusaurus write-translations",
+    "write-heading-ids": "docusaurus write-heading-ids"
+  },
+  "dependencies": {
+    "@docusaurus/core": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "@docusaurus/theme-common": "3.10.2",
+    "@mantine/core": "9.7.4",
+    "@mantine/hooks": "9.7.4",
+    "@mantinebuilder/brand": "workspace:*",
+    "@mdx-js/react": "3.1.1",
+    "@tabler/icons-react": "3.50.0",
+    "clsx": "2.1.1",
+    "prism-react-renderer": "2.4.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@docusaurus/module-type-aliases": "3.10.2",
+    "@docusaurus/tsconfig": "3.10.2",
+    "@docusaurus/types": "3.10.2",
+    "typescript": "7.0.2"
+  },
+  "browserslist": {
+    "production": [
+      ">0.5%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 3 chrome version",
+      "last 3 firefox version",
+      "last 5 safari version"
+    ]
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

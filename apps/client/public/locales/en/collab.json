@@ -1,0 +1,49 @@
+{
+  "status": {
+    "live": "Live",
+    "connecting": "Connecting…",
+    "offline": "Offline — changes will sync",
+    "offlineLong": "Offline — save to keep your changes now",
+    "offlineShort": "Offline",
+    "pending": "{{count}} pending"
+  },
+  "settings": {
+    "notifyPeers": "Show when people join or leave"
+  },
+  "peers": {
+    "joined": "{{name}} joined",
+    "left": "{{name}} left",
+    "many": "{{count}} people joined or left"
+  },
+  "notices": {
+    "readOnly": "You can only view this project. Your change was undone.",
+    "rejected": "The project did not accept a change.",
+    "serverError": "The project server reported a problem.",
+    "pageDeleted": "This page was deleted.",
+    "themeDeleted": "This theme was deleted."
+  },
+  "avatars": {
+    "label": "People in this project",
+    "more": "+{{count}}",
+    "moreLabel": "{{count}} more people",
+    "follow": "Follow {{name}}",
+    "following": "Following {{name}}. Select to stop.",
+    "at": {
+      "none": "Not on a page yet",
+      "page": "Editing a page",
+      "theme": "Editing a theme",
+      "project": "In the project"
+    }
+  },
+  "dots": {
+    "here": "Also here: {{names}}"
+  },
+  "claude": {
+    "badge": "✨ + Claude",
+    "badgeLabel": "Claude is editing with them",
+    "editing": "Claude is editing…"
+  },
+  "saved": {
+    "automatic": "Changes are saved as you work."
+  }
+}

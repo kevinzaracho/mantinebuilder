@@ -1,0 +1,35 @@
+{
+  "title": {
+    "projects": "Llegaste al límite de proyectos",
+    "ai": "Ya usaste las consultas de IA de hoy",
+    "collaborators": "Llegaste al límite de colaboradores",
+    "generic": "Esto necesita Pro"
+  },
+  "body": {
+    "projects": "El plan {{plan}} incluye {{limit}} proyectos y vos tenés {{used}}. Borrá uno para hacer lugar, o pasate a Pro para tener proyectos ilimitados.",
+    "ai": "Usaste las {{limit}} consultas de IA de hoy con el plan {{plan}}. El límite se reinicia {{reset}}.",
+    "aiNoLimit": "Usaste las consultas de IA de hoy con el plan {{plan}}. El límite se reinicia {{reset}}.",
+    "collaborators": "El plan {{plan}} permite {{limit}} colaboradores por proyecto. Quitá uno, o pasate a Pro para tener más.",
+    "generic": "Pasate a Pro para seguir."
+  },
+  "reset": {
+    "local": "a las {{time}} (tu hora)",
+    "utc": "a la medianoche UTC"
+  },
+  "plan": {
+    "free": "Gratis",
+    "pro": "Pro",
+    "current": "Estás en el plan {{plan}}."
+  },
+  "proIncludes": "Pro incluye proyectos ilimitados, 25 colaboradores por proyecto y 1.000 consultas de IA por día.",
+  "waitlist": {
+    "heading": "Pro llega pronto",
+    "text": "Anotate en la lista de espera y te avisamos cuando abra. No te mandamos nada más.",
+    "emailLabel": "Email",
+    "submit": "Anotarme en la lista de Pro",
+    "joined": "Listo, ya estás anotado. Te escribimos cuando abra Pro.",
+    "invalidEmail": "Escribí un email válido.",
+    "failed": "No pudimos guardar tu email. Probá de nuevo en un rato."
+  },
+  "close": "Cerrar"
+}

@@ -1,0 +1,45 @@
+{
+  "name": "mantinebuilder-monorepo",
+  "version": "5.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vp run -r --parallel dev",
+    "build": "vp run -r build",
+    "check": "vp check",
+    "fix": "vp check --fix",
+    "test": "vp test",
+    "dev:client": "vp run --filter @mantinebuilder/client dev",
+    "dev:server": "vp run --filter @mantinebuilder/server dev",
+    "dev:landing": "vp run --filter @mantinebuilder/landing dev",
+    "dev:auth": "vp run --filter @mantinebuilder/auth dev",
+    "dev:admin": "vp run --filter @mantinebuilder/admin dev",
+    "dev:preview": "vp run --filter @mantinebuilder/preview dev",
+    "dev:docs": "vp run --filter @mantinebuilder/docs dev",
+    "build:client": "vp run --filter @mantinebuilder/client build",
+    "build:server": "vp run --filter @mantinebuilder/server build",
+    "build:landing": "vp run --filter @mantinebuilder/landing build",
+    "build:auth": "vp run --filter @mantinebuilder/auth build",
+    "build:admin": "vp run --filter @mantinebuilder/admin build",
+    "build:preview": "vp run --filter @mantinebuilder/preview build",
+    "build:docs": "vp run --filter @mantinebuilder/docs build",
+    "clean": "rm -rf node_modules apps/*/node_modules packages/*/node_modules",
+    "prepare": "vp config --no-agent",
+    "bump": "tsx scripts/bump-version.ts",
+    "deadcode": "knip",
+    "deadcode:ci": "knip"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0",
+    "dotenv": "18.0.9",
+    "glob": "14.0.3",
+    "knip": "6.43.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vite-plus": "catalog:",
+    "wrangler": "4.155.0"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@12.16.1"
+}

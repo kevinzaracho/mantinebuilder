@@ -1,0 +1,30 @@
+{
+  "name": "@mantinebuilder/examples",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    },
+    "./*": {
+      "types": "./src/*.ts",
+      "import": "./src/*.ts"
+    }
+  },
+  "dependencies": {
+    "@tabler/icons-react": "3.50.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0"
+  },
+  "peerDependencies": {
+    "@mantine/core": ">=9",
+    "@mantine/hooks": ">=9",
+    "react": ">=19",
+    "react-dom": ">=19"
+  }
+}

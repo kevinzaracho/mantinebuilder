@@ -1,0 +1,106 @@
+{
+  "welcomeTitle": "Welcome!",
+  "welcomeDescription": "Create a new project to start building, or continue working on one you already have.",
+  "welcomeDescriptionGuest": "Sign in to access your projects and continue building.",
+  "projectTip": "A project groups your themes, components, and pages in one place. Use multiple projects to organize different ideas or clients.",
+  "projectTipGuest": "Your projects are saved locally in this browser. Sign in to sync them to the cloud.",
+  "accessMemberProjects": "You can also access projects where you're a member.",
+  "createProject": "Create Project",
+  "projects": "Projects",
+  "localProjects": "Local projects",
+  "noProjectsYet": "You have no projects yet.",
+  "noLocalProjectsYet": "You have no local projects yet.",
+  "moreOptions": "More options",
+  "open": "Open",
+  "successTitle": "Success",
+  "projectCreatedSuccess": "Project \"{{name}}\" created successfully",
+  "errorTitle": "Error",
+  "failedToCreateProject": "Failed to create project",
+  "name": "Name",
+  "enterProjectName": "Enter project name",
+  "canChangeNameLater": "You can change this later",
+  "generateRandomName": "Generate random name",
+  "create": "Create",
+  "poweredByAI": "Powered by AI",
+  "aiPlaceholder1": "Create a dashboard showing monthly revenue, active users, and a recent activity table.",
+  "aiPlaceholder2": "Build a settings panel with sections for profile information, billing, and API keys.",
+  "aiPlaceholder3": "Generate a responsive landing page with a hero, a features grid, and a testimonials section.",
+  "aiPlaceholder4": "Create a user management page with a searchable table and an invite-user modal.",
+  "aiPlaceholder5": "Design an onboarding flow with a welcome step, a form step, and a confirmation screen.",
+  "uploadToCloud": "Upload to cloud",
+  "uploadToCloudDescription": "Upload the project \"{{name}}\" to the cloud. This will create a new cloud project with all your pages and themes.",
+  "deleteLocalAfterUpload": "Delete local project after upload",
+  "upload": "Upload",
+  "cancel": "Cancel",
+  "uploadingProject": "Creating project...",
+  "uploadingPages": "Uploading {{count}} pages...",
+  "uploadingPage": "Uploading page \"{{name}}\" ({{current}}/{{total}})",
+  "uploadingThemes": "Uploading {{count}} themes...",
+  "uploadingTheme": "Uploading theme \"{{name}}\" ({{current}}/{{total}})",
+  "uploadComplete": "Upload complete!",
+  "uploadFailed": "Failed to upload project",
+  "projectUploadedSuccess": "Project \"{{name}}\" uploaded successfully",
+  "defaultThemeName": "Default theme",
+  "homePageName": "Home",
+  "localBadge": "Local",
+  "projectActions": "Actions for {{name}}",
+  "composer": {
+    "title": "What do you want to build?",
+    "description": "Describe it and Claude builds the project: theme, pages and components.",
+    "guestDescription": "Sign in to create with AI, or start from a template below.",
+    "label": "Describe what you want to build",
+    "hint": "Press {{keys}} to create",
+    "submit": "Create with AI",
+    "suggestions": "Suggestions",
+    "signInForAi": "Sign in to create with AI",
+    "orTemplates": "or start from a template"
+  },
+  "sections": {
+    "projects": "Your projects",
+    "count_one": "{{count}} project",
+    "count_other": "{{count}} projects",
+    "loadError": "We couldn't load your projects.",
+    "retry": "Try again"
+  },
+  "empty": {
+    "title": "No projects yet",
+    "text": "A project holds your theme, pages and components. Create one to start, or describe it to Claude.",
+    "guestText": "Projects you create here are saved in this browser.",
+    "createProject": "Create project",
+    "createWithAi": "Create with AI",
+    "seeTemplates": "See templates"
+  },
+  "templates": {
+    "title": "Start from a template",
+    "description": "A ready-made home page for your project. Change anything later.",
+    "startWith": "Start with {{name}}",
+    "blank": {
+      "name": "Blank page",
+      "description": "Start from an empty canvas."
+    },
+    "landing": {
+      "name": "Landing page",
+      "description": "Hero, features, testimonials and a call to action."
+    },
+    "pricing": {
+      "name": "Pricing",
+      "description": "Three plans with a comparison and a FAQ."
+    },
+    "auth-login": {
+      "name": "Sign in",
+      "description": "A sign-in form with social login."
+    },
+    "contact": {
+      "name": "Contact",
+      "description": "A contact form with company details."
+    },
+    "dashboard": {
+      "name": "Dashboard",
+      "description": "Metrics, a chart and a recent activity table."
+    }
+  },
+  "thumbnail": {
+    "empty": "No page to preview yet",
+    "unavailable": "Preview not available"
+  }
+}

@@ -1,0 +1,18 @@
+.control {
+  padding: 4px var(--mantine-spacing-sm);
+  border-radius: var(--mantine-radius-sm);
+  transition:
+    background-color 200ms ease,
+    color 200ms ease,
+    font-weight 200ms ease;
+
+  &:hover {
+    background-color: alpha(var(--mantine-color-dimmed), 0.1);
+  }
+
+  &[data-active] {
+    background-color: var(--mantine-primary-color-light);
+    color: var(--mantine-primary-color-filled);
+    font-weight: 500;
+  }
+}

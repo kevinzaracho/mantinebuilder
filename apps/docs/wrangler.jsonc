@@ -1,0 +1,10 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "mantinebuilder-docs",
+  "compatibility_date": "2026-10-28",
+  // Docusaurus static site served as Workers static assets. Headers live in static/_headers.
+  "assets": {
+    "directory": "./build",
+    "not_found_handling": "404-page",
+  },
+}

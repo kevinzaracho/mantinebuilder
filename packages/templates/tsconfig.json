@@ -1,0 +1,8 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    // Source-only workspace package: nothing is emitted.
+    "noEmit": true
+  },
+  "include": ["src/**/*"]
+}

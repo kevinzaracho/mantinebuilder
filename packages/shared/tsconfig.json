@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    // Source-only workspace package: apps consume src/*.ts directly, nothing is emitted.
+    "noEmit": true,
+
+    // JSX support for React components
+    "jsx": "react-jsx",
+    "moduleResolution": "bundler",
+
+    // DOM types for browser hooks
+    "lib": ["ES2022", "DOM", "DOM.Iterable"]
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    // Target & module (TypeScript 7: moduleResolution "bundler", no baseUrl)
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "moduleDetection": "force",
+    // TypeScript 7 defaults `types` to []. Each tsconfig lists the ambient types it needs.
+    "types": [],
+
+    // Interop
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+
+    // Type checking (strict)
+    "strict": true,
+    // Note: noUncheckedIndexedAccess disabled temporarily - many pre-existing errors need fixing
+    // "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+
+    // Output
+    "declaration": true,
+    "declarationMap": true,
+    "skipLibCheck": true,
+
+    // Path aliases are relative to the tsconfig that declares them
+    "paths": {
+      "@shared/*": ["./packages/shared/src/*"]
+    }
+  },
+  "exclude": ["node_modules", "**/node_modules", "**/dist"]
+}

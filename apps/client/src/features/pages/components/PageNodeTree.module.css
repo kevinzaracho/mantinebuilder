@@ -1,0 +1,58 @@
+/* Layers tree. Focus is shown on the row (the treeitem wraps the row and its children). */
+
+.treeitem {
+  outline: none;
+}
+
+.treeitem:focus-visible > .row {
+  outline: 2px solid var(--mantine-color-blue-5);
+  outline-offset: -2px;
+}
+
+.row {
+  border-radius: var(--mantine-radius-sm);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition:
+    background-color 120ms ease,
+    border-color 120ms ease;
+}
+
+.row:hover {
+  background-color: var(--mantine-color-default-hover);
+}
+
+.row[data-selected="true"] {
+  background-color: var(--mantine-color-gray-light);
+}
+
+.row[data-hidden="true"] {
+  opacity: 0.6;
+}
+
+.row[data-dragging="true"] {
+  opacity: 0.5;
+}
+
+.row[data-drop="inside"] {
+  background-color: var(--mantine-color-blue-light);
+  border-color: var(--mantine-color-blue-5);
+}
+
+.row[data-drop="invalid"] {
+  background-color: var(--mantine-color-red-light);
+  border-color: var(--mantine-color-red-5);
+}
+
+/*
+ * The children group is a fieldset (a group with no legend): reset its user-agent frame first.
+ * Each level indents 12px (6px margin + 6px padding around the guide line), so a panel of about
+ * 350px keeps room for labels several levels deep.
+ */
+.children {
+  min-inline-size: 0;
+  margin: 0 0 0 6px;
+  padding: 0 0 0 6px;
+  border: 0;
+  border-left: 1px solid color-mix(in srgb, var(--mantine-color-dimmed) 50%, transparent);
+}

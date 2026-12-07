@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    // Inlined from @docusaurus/tsconfig: that base sets baseUrl, which TypeScript 7 rejects.
+    "allowJs": true,
+    "esModuleInterop": true,
+    "jsx": "react-jsx",
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "types": ["@docusaurus/module-type-aliases"],
+    "paths": {
+      "@site/*": ["./*"]
+    }
+  },
+  "include": ["src/", "docs/", "docusaurus.config.ts", "sidebars.ts"]
+}

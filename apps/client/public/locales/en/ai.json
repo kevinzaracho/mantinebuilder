@@ -1,0 +1,122 @@
+{
+  "panel": {
+    "title": "Claude",
+    "tabsLabel": "Right panel",
+    "tabInspector": "Inspector",
+    "tabAi": "AI",
+    "empty": "Describe a page and Claude builds it in the editor. Each reply is one undo step.",
+    "working": "Claude is working…",
+    "streamRegion": "Claude's replies",
+    "imageCount": "{{count}} image attached",
+    "showMore": "Show more",
+    "showLess": "Show less",
+    "undone": "Undone: {{step}}",
+    "undoStep": "Undo this step",
+    "undoStepHint": "Only the latest change can be undone, and only while the page is unchanged since it.",
+    "usage": "{{used}} / {{limit}} today",
+    "usageLabel": "AI requests today",
+    "askAi": "Ask AI (Ctrl or ⌘ K)",
+    "clear": "Clear conversation"
+  },
+  "composer": {
+    "label": "Message to Claude",
+    "placeholder": "Describe what to build or change. {{send}} + Enter sends.",
+    "remaining": "{{count}} AI requests left today",
+    "quotaReached": "No AI requests left today. Upgrade your plan for more.",
+    "scopeWhole": "Applies to the whole page",
+    "scopeSelected": "Applies to the selected {{type}}",
+    "attach": "Attach image",
+    "attachFailed": "That image could not be read. Use PNG, JPEG, WebP or GIF.",
+    "attachLimit": "You can attach up to {{count}} images.",
+    "attachments": "Attached images",
+    "attachedImage": "Attached image",
+    "removeImage": "Remove image",
+    "stop": "Stop",
+    "send": "Send",
+    "ideas": "Ideas"
+  },
+  "suggestions": {
+    "compact": "Make this more compact",
+    "translate": "Translate this to Spanish",
+    "responsive": "Make it responsive for phones",
+    "faq": "Add a FAQ section below",
+    "landing": "A SaaS landing page for a coffee subscription, warm and minimal",
+    "pricing": "Add a three-tier pricing section",
+    "contact": "Add a contact form"
+  },
+  "step": {
+    "insert": "Added {{what}}",
+    "insertMany": "Added {{count}} elements, starting with {{what}}",
+    "replace": "Replaced a section with {{what}}",
+    "update": "Updated {{count}} properties",
+    "remove": "Removed {{count}} elements",
+    "move": "Moved an element",
+    "pageBackground": "Changed the page background",
+    "theme": "Changed {{count}} theme settings",
+    "palette": "Created the {{name}} color palette"
+  },
+  "error": {
+    "quota": "You have used today's AI requests. They reset at {{time}}.",
+    "rateLimited": "Too many AI requests at once. Wait a minute and try again.",
+    "notConfigured": "AI is not set up on this server yet.",
+    "rejected": "Claude could not work with that request. Try a shorter or simpler one.",
+    "unavailable": "AI is unavailable right now. Try again in a moment.",
+    "signIn": "Your session ended. Sign in again to use AI.",
+    "noAccess": "You need edit access to this project to use AI.",
+    "offline": "You seem to be offline. Changes made so far are kept.",
+    "refusal": "Claude declined this request. Try describing it differently.",
+    "truncated": "The answer was too long and was cut off, so nothing was applied for that step. Ask for a smaller change.",
+    "maxTurns": "Claude stopped after many steps. Changes made so far are kept.",
+    "generic": "Something went wrong while Claude was working. Changes made so far are kept."
+  },
+  "notice": {
+    "stopped": "Stopped. Changes made so far stay on the page."
+  },
+  "cta": {
+    "title": "Sign in to use AI",
+    "body": "AI works with an account. Sign in to build and edit pages with Claude.",
+    "localProject": "This project lives only in this browser. Sign in to use AI with a project on your account.",
+    "signIn": "Sign in"
+  },
+  "empty": {
+    "title": "Start with a sentence",
+    "body": "Describe the page you want. Claude builds it on the canvas, and you can keep editing it by hand."
+  },
+  "canvasMenu": {
+    "ask": "Ask AI to change this"
+  },
+  "theme": {
+    "button": "Generate with AI",
+    "title": "Generate a theme",
+    "intro": "Describe the look. Claude proposes a full theme you can preview before applying it.",
+    "prompt": "Describe the look",
+    "promptPlaceholder": "Warm and minimal, earthy colors, rounded corners, friendly serif headings",
+    "brandColor": "Brand color (optional)",
+    "brandColorPlaceholder": "#3b5bdb",
+    "attachLogo": "Attach a logo or screenshot",
+    "imagesAttached": "{{count}} image(s) attached",
+    "generate": "Generate",
+    "previewToggle": "Preview",
+    "before": "Before",
+    "after": "After",
+    "apply": "Apply theme",
+    "applyHint": "Applying is one undo step. Undo reverts the whole theme.",
+    "applied": "The theme is applied. Undo reverts it.",
+    "appliedTitle": "Theme applied",
+    "discard": "Discard"
+  },
+  "project": {
+    "button": "Create with AI",
+    "title": "Create a project with AI",
+    "prompt": "What do you want to build?",
+    "promptPlaceholder": "A landing page for a coffee subscription: warm, minimal, with pricing and a contact form",
+    "start": "Create",
+    "open": "Open project",
+    "stage": {
+      "project": "Creating the project",
+      "theme": "Designing the theme",
+      "plan": "Planning the pages"
+    },
+    "page": "Building {{name}}"
+  }
+}

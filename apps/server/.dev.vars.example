@@ -1,0 +1,12 @@
+# Copy to .dev.vars (gitignored) and fill in. Local values only.
+# Generate PASSWORD_PEPPER with: openssl rand -base64 32
+ENVIRONMENT=development
+COOKIE_DOMAIN=.mantinebuilder.test
+COOKIE_SECURE=true
+COOKIE_SAMESITE=Lax
+PUBLIC_API_URL=
+CORS_ALLOWED_ORIGINS=https://app.mantinebuilder.test:5200,http://app.mantinebuilder.test:5200,https://auth.mantinebuilder.test:5500,http://auth.mantinebuilder.test:5500,https://preview.mantinebuilder.test:5300,http://preview.mantinebuilder.test:5300,https://landing.mantinebuilder.test:5400,http://landing.mantinebuilder.test:5400,https://admin.mantinebuilder.test:5600,http://admin.mantinebuilder.test:5600,https://docs.mantinebuilder.test:5700,http://docs.mantinebuilder.test:5700
+PASSWORD_PEPPER=
+MAILGUN_API_KEY=
+# Anthropic API key for the AI proxy (never commit it). Without it /api/ai returns 503.
+ANTHROPIC_API_KEY=

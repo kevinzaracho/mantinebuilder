@@ -1,0 +1,106 @@
+{
+  "welcomeTitle": "¡Bienvenido!",
+  "welcomeDescription": "Creá un nuevo proyecto para empezar a construir, o continuá trabajando en uno que ya tengas.",
+  "welcomeDescriptionGuest": "Iniciá sesión para acceder a tus proyectos y continuar construyendo.",
+  "projectTip": "Un proyecto agrupa tus temas, componentes y páginas en un solo lugar. Usá múltiples proyectos para organizar diferentes ideas o clientes.",
+  "projectTipGuest": "Tus proyectos se guardan localmente en este navegador. Iniciá sesión para sincronizarlos en la nube.",
+  "accessMemberProjects": "También podés acceder a proyectos donde sos miembro.",
+  "createProject": "Crear Proyecto",
+  "projects": "Proyectos",
+  "localProjects": "Proyectos locales",
+  "noProjectsYet": "Todavía no tenés proyectos.",
+  "noLocalProjectsYet": "Todavía no tenés proyectos locales.",
+  "moreOptions": "Más opciones",
+  "open": "Abrir",
+  "successTitle": "Éxito",
+  "projectCreatedSuccess": "Proyecto \"{{name}}\" creado exitosamente",
+  "errorTitle": "Error",
+  "failedToCreateProject": "Error al crear el proyecto",
+  "name": "Nombre",
+  "enterProjectName": "Ingresá el nombre del proyecto",
+  "canChangeNameLater": "Podés cambiar esto después",
+  "generateRandomName": "Generar nombre aleatorio",
+  "create": "Crear",
+  "poweredByAI": "Impulsado por IA",
+  "aiPlaceholder1": "Creá un dashboard mostrando ingresos mensuales, usuarios activos y una tabla de actividad reciente.",
+  "aiPlaceholder2": "Construí un panel de configuración con secciones para información de perfil, facturación y claves API.",
+  "aiPlaceholder3": "Generá una landing page responsive con un hero, una grilla de características y una sección de testimonios.",
+  "aiPlaceholder4": "Creá una página de gestión de usuarios con una tabla buscable y un modal para invitar usuarios.",
+  "aiPlaceholder5": "Diseñá un flujo de onboarding con un paso de bienvenida, un paso de formulario y una pantalla de confirmación.",
+  "uploadToCloud": "Subir a la nube",
+  "uploadToCloudDescription": "Subir el proyecto \"{{name}}\" a la nube. Esto creará un nuevo proyecto en la nube con todas tus páginas y temas.",
+  "deleteLocalAfterUpload": "Eliminar proyecto local después de subir",
+  "upload": "Subir",
+  "cancel": "Cancelar",
+  "uploadingProject": "Creando proyecto...",
+  "uploadingPages": "Subiendo {{count}} páginas...",
+  "uploadingPage": "Subiendo página \"{{name}}\" ({{current}}/{{total}})",
+  "uploadingThemes": "Subiendo {{count}} temas...",
+  "uploadingTheme": "Subiendo tema \"{{name}}\" ({{current}}/{{total}})",
+  "uploadComplete": "¡Subida completa!",
+  "uploadFailed": "Error al subir el proyecto",
+  "projectUploadedSuccess": "Proyecto \"{{name}}\" subido exitosamente",
+  "defaultThemeName": "Tema base",
+  "homePageName": "Inicio",
+  "localBadge": "Local",
+  "projectActions": "Acciones de {{name}}",
+  "composer": {
+    "title": "¿Qué querés construir?",
+    "description": "Describilo y Claude arma el proyecto: tema, páginas y componentes.",
+    "guestDescription": "Iniciá sesión para crear con IA, o empezá desde una plantilla.",
+    "label": "Describí lo que querés construir",
+    "hint": "Presioná {{keys}} para crear",
+    "submit": "Crear con IA",
+    "suggestions": "Sugerencias",
+    "signInForAi": "Iniciá sesión para crear con IA",
+    "orTemplates": "o empezá desde una plantilla"
+  },
+  "sections": {
+    "projects": "Tus proyectos",
+    "count_one": "{{count}} proyecto",
+    "count_other": "{{count}} proyectos",
+    "loadError": "No pudimos cargar tus proyectos.",
+    "retry": "Reintentar"
+  },
+  "empty": {
+    "title": "Todavía no tenés proyectos",
+    "text": "Un proyecto guarda tu tema, tus páginas y tus componentes. Creá uno para empezar o describíselo a Claude.",
+    "guestText": "Los proyectos que creás acá se guardan en este navegador.",
+    "createProject": "Crear proyecto",
+    "createWithAi": "Crear con IA",
+    "seeTemplates": "Ver plantillas"
+  },
+  "templates": {
+    "title": "Empezá desde una plantilla",
+    "description": "Una página de inicio lista para usar en tu proyecto. Podés cambiar lo que quieras después.",
+    "startWith": "Empezar con {{name}}",
+    "blank": {
+      "name": "Página en blanco",
+      "description": "Empezá con el lienzo vacío."
+    },
+    "landing": {
+      "name": "Landing",
+      "description": "Portada, funciones, testimonios y un llamado a la acción."
+    },
+    "pricing": {
+      "name": "Precios",
+      "description": "Tres planes con comparación y preguntas frecuentes."
+    },
+    "auth-login": {
+      "name": "Iniciar sesión",
+      "description": "Un formulario de acceso con inicio social."
+    },
+    "contact": {
+      "name": "Contacto",
+      "description": "Un formulario de contacto con los datos de la empresa."
+    },
+    "dashboard": {
+      "name": "Panel",
+      "description": "Métricas, un gráfico y una tabla de actividad reciente."
+    }
+  },
+  "thumbnail": {
+    "empty": "Todavía no hay una página para mostrar",
+    "unavailable": "Vista previa no disponible"
+  }
+}

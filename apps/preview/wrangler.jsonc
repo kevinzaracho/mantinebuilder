@@ -1,0 +1,10 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "mantinebuilder-preview",
+  "compatibility_date": "2026-10-28",
+  // Static SPA served as Workers static assets. Headers live in public/_headers.
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application",
+  },
+}

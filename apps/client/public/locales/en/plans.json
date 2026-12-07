@@ -1,0 +1,35 @@
+{
+  "title": {
+    "projects": "Project limit reached",
+    "ai": "Today's AI requests are used up",
+    "collaborators": "Collaborator limit reached",
+    "generic": "This needs Pro"
+  },
+  "body": {
+    "projects": "The {{plan}} plan includes {{limit}} projects, and you have {{used}}. Delete one to make room, or upgrade for unlimited projects.",
+    "ai": "You used all {{limit}} AI requests for today on the {{plan}} plan. Your limit resets {{reset}}.",
+    "aiNoLimit": "You used today's AI requests on the {{plan}} plan. Your limit resets {{reset}}.",
+    "collaborators": "The {{plan}} plan allows {{limit}} collaborators per project. Remove one, or upgrade for more.",
+    "generic": "Upgrade to keep going."
+  },
+  "reset": {
+    "local": "at {{time}} (your time)",
+    "utc": "at midnight UTC"
+  },
+  "plan": {
+    "free": "Free",
+    "pro": "Pro",
+    "current": "You're on the {{plan}} plan."
+  },
+  "proIncludes": "Pro includes unlimited projects, 25 collaborators per project and 1,000 AI requests a day.",
+  "waitlist": {
+    "heading": "Pro is coming soon",
+    "text": "Join the waitlist and we'll let you know when it opens. We won't send anything else.",
+    "emailLabel": "Email",
+    "submit": "Join the Pro waitlist",
+    "joined": "You're on the list. We'll write when Pro opens.",
+    "invalidEmail": "Enter a valid email address.",
+    "failed": "We couldn't save your email. Try again in a moment."
+  },
+  "close": "Close"
+}

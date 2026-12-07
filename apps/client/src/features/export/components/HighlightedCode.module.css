@@ -1,0 +1,61 @@
+/* Token colors for highlight.js output, from the Mantine palette, light and dark. */
+.code {
+  --hl-keyword: var(--mantine-color-violet-7);
+  --hl-string: var(--mantine-color-teal-8);
+  --hl-number: var(--mantine-color-orange-8);
+  --hl-title: var(--mantine-color-blue-8);
+  --hl-attr: var(--mantine-color-cyan-8);
+  --hl-comment: var(--mantine-color-gray-6);
+  --hl-punctuation: var(--mantine-color-gray-7);
+
+  @mixin dark {
+    --hl-keyword: var(--mantine-color-violet-3);
+    --hl-string: var(--mantine-color-teal-3);
+    --hl-number: var(--mantine-color-orange-3);
+    --hl-title: var(--mantine-color-blue-3);
+    --hl-attr: var(--mantine-color-cyan-3);
+    --hl-comment: var(--mantine-color-dark-2);
+    --hl-punctuation: var(--mantine-color-dark-1);
+  }
+
+  :global(.hljs-keyword),
+  :global(.hljs-literal),
+  :global(.hljs-built_in),
+  :global(.hljs-type),
+  :global(.hljs-meta) {
+    color: var(--hl-keyword);
+  }
+
+  :global(.hljs-string),
+  :global(.hljs-regexp),
+  :global(.hljs-template-variable) {
+    color: var(--hl-string);
+  }
+
+  :global(.hljs-number) {
+    color: var(--hl-number);
+  }
+
+  :global(.hljs-title),
+  :global(.hljs-name),
+  :global(.hljs-tag) {
+    color: var(--hl-title);
+  }
+
+  :global(.hljs-attr),
+  :global(.hljs-attribute),
+  :global(.hljs-property),
+  :global(.hljs-variable) {
+    color: var(--hl-attr);
+  }
+
+  :global(.hljs-comment) {
+    color: var(--hl-comment);
+    font-style: italic;
+  }
+
+  :global(.hljs-punctuation),
+  :global(.hljs-operator) {
+    color: var(--hl-punctuation);
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "status": {
+    "live": "En vivo",
+    "connecting": "Conectando…",
+    "offline": "Sin conexión — los cambios se sincronizan",
+    "offlineLong": "Sin conexión — guardá ahora para no perder cambios",
+    "offlineShort": "Sin conexión",
+    "pending": "{{count}} pendientes"
+  },
+  "settings": {
+    "notifyPeers": "Avisar cuando alguien entra o sale"
+  },
+  "peers": {
+    "joined": "{{name}} se unió",
+    "left": "{{name}} salió",
+    "many": "{{count}} personas entraron o salieron"
+  },
+  "notices": {
+    "readOnly": "Solo tenés permiso para ver este proyecto. Tu cambio se deshizo.",
+    "rejected": "El proyecto no aceptó un cambio.",
+    "serverError": "El servidor del proyecto reportó un problema.",
+    "pageDeleted": "Esta página fue eliminada.",
+    "themeDeleted": "Este tema fue eliminado."
+  },
+  "avatars": {
+    "label": "Personas en este proyecto",
+    "more": "+{{count}}",
+    "moreLabel": "{{count}} personas más",
+    "follow": "Seguir a {{name}}",
+    "following": "Siguiendo a {{name}}. Elegí para dejar de seguir.",
+    "at": {
+      "none": "Todavía no está en una página",
+      "page": "Editando una página",
+      "theme": "Editando un tema",
+      "project": "En el proyecto"
+    }
+  },
+  "dots": {
+    "here": "También acá: {{names}}"
+  },
+  "claude": {
+    "badge": "✨ + Claude",
+    "badgeLabel": "Claude está editando con esa persona",
+    "editing": "Claude está editando…"
+  },
+  "saved": {
+    "automatic": "Los cambios se guardan mientras trabajás."
+  }
+}

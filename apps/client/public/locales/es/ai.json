@@ -1,0 +1,122 @@
+{
+  "panel": {
+    "title": "Claude",
+    "tabsLabel": "Panel derecho",
+    "tabInspector": "Inspector",
+    "tabAi": "IA",
+    "empty": "Describí una página y Claude la arma en el editor. Cada respuesta es un paso para deshacer.",
+    "working": "Claude está trabajando…",
+    "streamRegion": "Respuestas de Claude",
+    "imageCount": "{{count}} imagen adjunta",
+    "showMore": "Ver más",
+    "showLess": "Ver menos",
+    "undone": "Deshecho: {{step}}",
+    "undoStep": "Deshacer este paso",
+    "undoStepHint": "Solo se puede deshacer el último cambio, y mientras la página no haya cambiado desde entonces.",
+    "usage": "{{used}} / {{limit}} hoy",
+    "usageLabel": "Pedidos de IA hoy",
+    "askAi": "Preguntale a la IA (Ctrl o ⌘ K)",
+    "clear": "Borrar conversación"
+  },
+  "composer": {
+    "label": "Mensaje para Claude",
+    "placeholder": "Contá qué armar o qué cambiar. {{send}} + Enter envía.",
+    "remaining": "Te quedan {{count}} pedidos de IA hoy",
+    "quotaReached": "Ya usaste los pedidos de IA de hoy. Mejorá tu plan para seguir.",
+    "scopeWhole": "Se aplica a toda la página",
+    "scopeSelected": "Se aplica al {{type}} seleccionado",
+    "attach": "Adjuntar imagen",
+    "attachFailed": "No se pudo leer esa imagen. Usá PNG, JPEG, WebP o GIF.",
+    "attachLimit": "Podés adjuntar hasta {{count}} imágenes.",
+    "attachments": "Imágenes adjuntas",
+    "attachedImage": "Imagen adjunta",
+    "removeImage": "Quitar imagen",
+    "stop": "Detener",
+    "send": "Enviar",
+    "ideas": "Ideas"
+  },
+  "suggestions": {
+    "compact": "Hacelo más compacto",
+    "translate": "Traducilo al español",
+    "responsive": "Hacelo responsive para celulares",
+    "faq": "Agregá una sección de preguntas frecuentes abajo",
+    "landing": "Una landing de SaaS para una suscripción de café, cálida y minimalista",
+    "pricing": "Agregá una sección de precios de tres planes",
+    "contact": "Agregá un formulario de contacto"
+  },
+  "step": {
+    "insert": "Agregado: {{what}}",
+    "insertMany": "Agregados {{count}} elementos, empezando por {{what}}",
+    "replace": "Reemplazada una sección por {{what}}",
+    "update": "Actualizadas {{count}} propiedades",
+    "remove": "Quitados {{count}} elementos",
+    "move": "Movido un elemento",
+    "pageBackground": "Cambiado el fondo de la página",
+    "theme": "Cambiados {{count}} ajustes del tema",
+    "palette": "Creada la paleta de color {{name}}"
+  },
+  "error": {
+    "quota": "Ya usaste los pedidos de IA de hoy. Se reinician el {{time}}.",
+    "rateLimited": "Hay demasiados pedidos de IA a la vez. Esperá un minuto y probá de nuevo.",
+    "notConfigured": "La IA todavía no está configurada en este servidor.",
+    "rejected": "Claude no pudo procesar ese pedido. Probá con uno más corto o más simple.",
+    "unavailable": "La IA no está disponible ahora. Probá de nuevo en un momento.",
+    "signIn": "Tu sesión terminó. Volvé a iniciar sesión para usar la IA.",
+    "noAccess": "Necesitás permiso de edición en este proyecto para usar la IA.",
+    "offline": "Parece que no tenés conexión. Los cambios hechos hasta ahora se conservan.",
+    "refusal": "Claude no pudo hacer ese pedido. Probá describirlo de otra forma.",
+    "truncated": "La respuesta fue demasiado larga y se cortó, así que no se aplicó ese paso. Pedí un cambio más chico.",
+    "maxTurns": "Claude se detuvo después de muchos pasos. Los cambios hechos hasta ahora se conservan.",
+    "generic": "Algo salió mal mientras Claude trabajaba. Los cambios hechos hasta ahora se conservan."
+  },
+  "notice": {
+    "stopped": "Detenido. Los cambios hechos hasta ahora quedan en la página."
+  },
+  "cta": {
+    "title": "Iniciá sesión para usar la IA",
+    "body": "La IA funciona con una cuenta. Iniciá sesión para armar y editar páginas con Claude.",
+    "localProject": "Este proyecto vive solo en este navegador. Iniciá sesión para usar la IA con un proyecto de tu cuenta.",
+    "signIn": "Iniciar sesión"
+  },
+  "empty": {
+    "title": "Empezá con una frase",
+    "body": "Describí la página que querés. Claude la arma en el lienzo y después podés seguir editándola a mano."
+  },
+  "canvasMenu": {
+    "ask": "Pedirle a la IA que cambie esto"
+  },
+  "theme": {
+    "button": "Generar con IA",
+    "title": "Generar un tema",
+    "intro": "Describí el estilo. Claude propone un tema completo que podés ver antes de aplicarlo.",
+    "prompt": "Describí el estilo",
+    "promptPlaceholder": "Cálido y minimalista, colores tierra, esquinas redondeadas, títulos con serif amigable",
+    "brandColor": "Color de marca (opcional)",
+    "brandColorPlaceholder": "#3b5bdb",
+    "attachLogo": "Adjuntar un logo o captura",
+    "imagesAttached": "{{count}} imagen(es) adjunta(s)",
+    "generate": "Generar",
+    "previewToggle": "Vista previa",
+    "before": "Antes",
+    "after": "Después",
+    "apply": "Aplicar tema",
+    "applyHint": "Aplicar es un solo paso para deshacer. Deshacer revierte todo el tema.",
+    "applied": "El tema quedó aplicado. Deshacer lo revierte.",
+    "appliedTitle": "Tema aplicado",
+    "discard": "Descartar"
+  },
+  "project": {
+    "button": "Crear con IA",
+    "title": "Crear un proyecto con IA",
+    "prompt": "¿Qué querés armar?",
+    "promptPlaceholder": "Una landing para una suscripción de café: cálida, minimalista, con precios y un formulario de contacto",
+    "start": "Crear",
+    "open": "Abrir proyecto",
+    "stage": {
+      "project": "Creando el proyecto",
+      "theme": "Diseñando el tema",
+      "plan": "Planificando las páginas"
+    },
+    "page": "Armando {{name}}"
+  }
+}

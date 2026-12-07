@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+# This is a private authentication page - do not index
